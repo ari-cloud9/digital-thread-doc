@@ -71,6 +71,7 @@ nav:
     - RBAC vs PBAC: technical/rbac-vs-pbac.md
     - OPAとREGOによるPBAC: technical/opa-rego-pbac.md
     - AIエージェント連携: technical/ai-agent-integration.md
+    - 単位管理とは: technical/unit-management.md
 
 markdown_extensions:
   - admonition
