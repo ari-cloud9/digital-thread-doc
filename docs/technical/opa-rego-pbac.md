@@ -294,13 +294,13 @@ package epc.time_based
 
 default allow = false
 
-# 工作时间中の編集許可
+# 勤務時間中の編集許可
 allow {
     input.action == "edit"
     is_working_hours()
 }
 
-# 工作时间の判定
+# 勤務時間の判定
 is_working_hours() {
     time.clock([hour, minute, second])
     hour >= 9

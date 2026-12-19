@@ -8,7 +8,7 @@
 | **鉄道メタファー** | 自動記録装置 |
 | **役割** | AIによる自動アノテーションとOKF生成 |
 | **前提知識** | [ファセットとオントロジー](../ontology/facets-and-ontology.md) |
-| **関連ドキュメント** | [I/Oデータモデル管理](../design-ipo/io-data-model.md), [分散管理と協調](../governance/distributed-management.md) |
+| **関連ドキュメント** | [I/Oデータモデル管理](../design-ipo/io-data-model.md), [分散管理と協調](../governance/distributed-management.md), [AIエージェント連携](../technical/ai-agent-integration.md), [AIアシスト](ai-assist.md) |
 
 ## AIによる自動アノテーション
 

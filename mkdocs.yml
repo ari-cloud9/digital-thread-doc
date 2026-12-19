@@ -49,6 +49,7 @@ nav:
     - Taxonomy、オントロジー、知識グラフ、セマンティックレイヤー: ontology/taxonomy-ontology-knowledge-graph-semantic-layer.md
   - AI生成:
     - AIアノテーション: generation/ai-annotation.md
+    - AIアシスト: generation/ai-assist.md
   - ガバナンス:
     - 分散管理と協調: governance/distributed-management.md
     - 承認プロセス: governance/approval-workflow.md
@@ -69,6 +70,7 @@ nav:
     - オーケストレーション vs コレオグラフィ―: technical/orchestration-vs-choreography.md
     - RBAC vs PBAC: technical/rbac-vs-pbac.md
     - OPAとREGOによるPBAC: technical/opa-rego-pbac.md
+    - AIエージェント連携: technical/ai-agent-integration.md
 
 markdown_extensions:
   - admonition

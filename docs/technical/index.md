@@ -23,6 +23,7 @@ IT技術に疎い読者向けに解説する。
 | **オーケストレーション vs コレオグラフィ―** | [オーケストレーション vs コレオグラフィ―](orchestration-vs-choreography.md) | システム間の協調パターン |
 | **RBAC vs PBAC** | [RBAC vs PBAC](rbac-vs-pbac.md) | アクセス制御モデル |
 | **OPAとREGO** | [OPAとREGOによるPBAC](opa-rego-pbac.md) | ポリシーベースのアクセス制御 |
+| **AIエージェント連携** | [AIエージェント連携](ai-agent-integration.md) | AIエージェントとの連携 |
 
 ## 読み方
 

@@ -385,7 +385,7 @@ users:
 ```yaml
 # ポリシーの定義
 policies:
-  - name: "工作时间中の編集許可"
+  - name: "勤務時間中の編集許可"
     effect: "allow"
     condition:
       time:

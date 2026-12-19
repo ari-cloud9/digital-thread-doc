@@ -140,6 +140,7 @@ graph LR
 | [DataHub vs OKF+Hybrid](metadata/datahub-vs-okf.md) | 静的メタデータ管理の比較 | 記録方式の選定 |
 | [ファセットとオントロジー](ontology/facets-and-ontology.md) | ファセット分類と簡易オントロジーの関係 | 駅の案内・貨車のタイプ・荷札 |
 | [AIアノテーション](generation/ai-annotation.md) | AIによる自動アノテーションとOKF生成 | 自動記録装置 |
+| [AIアシスト](generation/ai-assist.md) | EPC設計業務におけるAIアシスト | 指令室の運行支援 |
 | [分散管理と協調](governance/distributed-management.md) | 複数ディシプリンの分散管理と協調メカニズム | 複数の鉄道会社の協調 |
 | [承認プロセス](governance/approval-workflow.md) | データとメタデータの記録、承認フロー | 列車運行ルール・臨時列車（リサイクルワーク） |
 | [コレオグラフィー](governance/choreography.md) | 分散した承認プロセスの連携 | 列車運行の調整 |
@@ -159,6 +160,7 @@ IT技術に疎い読者向けに、本ドキュメントで使用される**IT�
 | **Markdown / YAML** | [MarkdownとYAML](technical/markdown-yaml.md) |
 | **メタデータ** | [メタデータとは](technical/metadata.md) |
 | **イベント駆動アーキテクチャ** | [イベント駆動アーキテクチャ](technical/event-driven.md) |
+| **AIエージェント連携** | [AIエージェント連携](technical/ai-agent-integration.md) |
 
 ## 想定する読み手
 

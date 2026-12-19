@@ -190,6 +190,8 @@ OKFは、AIエージェントとの連携を容易にするためのエコシス
 | **Cursor Skill** | CursorがOKF仕様に準拠したバンドルを生成 |
 | **Validator** | バンドルの適合性を検証 |
 
+連携パターン（ファイルアクセス、APIアクセス、MCPサーバー、Skill）やガバナンスの詳細は、[AIエージェント連携](ai-agent-integration.md)を参照。
+
 ### 2. Gitネイティブな知識管理（主要な目的の1つ）
 
 OKFは**Gitネイティブ**に設計されている：
@@ -431,3 +433,4 @@ category: material
 - [DataHub vs OKF+Hybrid](../metadata/datahub-vs-okf.md) - OKFとDataHubの比較
 - [ファセットとオントロジー](../ontology/facets-and-ontology.md) - オントロジーの定義
 - [MarkdownとYAML](markdown-yaml.md) - MarkdownとYAMLの基礎
+- [AIエージェント連携](ai-agent-integration.md) - AIエージェントがOKFと連携する方法
