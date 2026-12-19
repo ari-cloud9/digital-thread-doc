@@ -8,7 +8,7 @@
 | **鉄道メタファー** | 貨車・データ成熟度（異なる貨車を連結して出発） |
 | **役割** | 実業務から不変の Design IPO を抽出し、I/Oデータモデルを管理 |
 | **前提知識** | [三層アーキテクチャ](../architecture/three-layer.md) |
-| **関連ドキュメント** | [Process Lineage](process-lineage.md), [JSON API境界](../integration/json-api-boundary.md) |
+| **関連ドキュメント** | [Process Lineage](process-lineage.md), [JSON API境界](../integration/json-api-boundary.md), [データ成熟度とリスク管理](../governance/data-maturity-risk.md) |
 
 ## Design IPOとは
 

@@ -7,7 +7,7 @@
 | **技術カテゴリ** | データ記述・知識表現 |
 | **使用箇所** | Layer 0/1/2 全体のデータ管理（OKF frontmatter、DB、JSON） |
 | **主要な目的** | データの検索・追跡・接続・分析を可能にする |
-| **関連ドキュメント** | [DataHub vs OKF+Hybrid](../metadata/datahub-vs-okf.md), [I/Oデータモデル管理](../design-ipo/io-data-model.md), [Git管理とDB管理](../operations/git-and-db.md) |
+| **関連ドキュメント** | [DataHub vs OKF+Hybrid](../metadata/datahub-vs-okf.md), [I/Oデータモデル管理](../design-ipo/io-data-model.md), [Git管理とDB管理](../operations/git-and-db.md), [データ成熟度とリスク管理](../governance/data-maturity-risk.md) |
 
 ## 概念：メタデータとは何か
 
