@@ -1,0 +1,17 @@
+# MkDocs build output
+site/
+
+# Serena config
+.serena/
+
+# Temporary build logs
+build_*.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# OS junk
+.DS_Store
+Thumbs.db
+nul
