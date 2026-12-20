@@ -208,6 +208,119 @@ JSON Schema → データの構造が明確 → 開発者が理解しやすい
 }
 ```
 
+## YAMLでのJSON Schema管理
+
+### なぜYAMLを使うのか
+
+JSON SchemaはJSON形式で定義するのが標準だが、**YAML形式でも管理可能**。
+YAMLを使う主な理由は**コメント（アノテーション）対応**である。
+
+| 項目 | JSON | YAML |
+|------|------|------|
+| **コメント** | ❌ 非対応 | ✅ 対応（`#`） |
+| **ドキュメント化** | 別途必要 | スキーマ内可能 |
+| **保守性** | 低い | 高い |
+
+### YAMLの利点：コメントをアノテーションとして使用
+
+```yaml
+# I/Oデータモデル
+# 作成日: 2026-01-15
+# 更新日: 2026-04-01
+# 作者: 設計部門
+
+$schema: "http://json-schema.org/draft-07/schema#"
+title: I/O Data Model
+description: "Design IPOのI/Oデータモデル"
+
+properties:
+  process_id:
+    type: string
+    description: "プロセスID（一意の識別子）"
+    # 例: "process-001", "process-002"
+  
+  inputs:
+    type: array
+    description: "入力データのリスト"
+    # 上流ProcessのOutputがここに格納される
+    items:
+      type: object
+      properties:
+        name:
+          type: string
+          description: "入力データの名前"
+        source:
+          type: string
+          description: "数据来源のProcess ID"
+          # 例: "upstream-process-001"
+```
+
+### コメントの活用例
+
+#### 1. 使用例の埋め込み
+```yaml
+properties:
+  pressure:
+    type: number
+    description: "設計圧力（kPa）"
+    # 使用例:
+    # - 常圧: 101.325
+    # - 高圧: 1000-5000
+    # - 超高圧: 10000以上
+```
+
+#### 2. 保守時のヒント
+```yaml
+properties:
+  diameter:
+    type: number
+    minimum: 0
+    maximum: 100
+    # 注意: 単位はメートル
+    # 2026-03-15: 仕様変更により最大値を50から100に拡張
+```
+
+#### 3. TODOやFIXMEの記録
+```yaml
+properties:
+  material:
+    type: string
+    # TODO: 材料リストをオントロジーから参照するように変更
+    # FIXME: 現在ハードコードされている
+    enum: ["steel", "stainless-steel", "aluminum"]
+```
+
+### JSONへの変換
+
+YAMLで管理したスキーマは、JSONに変換して使用する：
+
+```bash
+# yq を使用
+yq -o=json schema.yaml > schema.json
+
+# Python を使用
+python -c "import yaml, json; print(json.dumps(yaml.safe_load(open('schema.yaml'))))" > schema.json
+```
+
+### 推奨ワークフロー
+
+1. **YAMLで編集**（コメント付き）
+2. **JSONに変換**（自動生成）
+3. **JSONで検証**（ツール互換性）
+
+```
+schemas/
+├── io-data-model.yaml      # YAMLで管理（コメント付き）
+├── io-data-model.json      # 自動生成されたJSON
+└── README.md               # ドキュメント
+```
+
+### 注意点
+
+- **JSON Schema仕様はJSON形式**：YAMLは補助的な管理形式
+- **ツール互換性の確認**：使用する検証ツールがYAMLをサポートしているか確認
+- **変換の自動化**：CI/CDパイプラインで自動変換を推奨
+
 ## JSON vs XML の比較
 
 | 項目 | JSON | XML |
