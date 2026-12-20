@@ -1,0 +1,26 @@
+/*
+ * カスタムスタイル: コンテンツ幅の拡大
+ * Windowsの画面幅に合わせて中央のコンテンツを広げる
+ */
+
+/* メインコンテンツの最大幅を広げる */
+.md-grid {
+  max-width: 100% !important;
+}
+
+/* コンテンツエリアの幅を広げる */
+.md-content {
+  max-width: 100% !important;
+}
+
+/* 記事エリアの幅を広げる */
+.md-content__inner {
+  max-width: 100% !important;
+}
+
+/* 必要に応じて、左右のナビゲーションの幅も調整可能 */
+/*
+.md-sidebar {
+  width: 20rem;
+}
+*/
