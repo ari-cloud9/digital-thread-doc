@@ -105,33 +105,7 @@ EPCプロジェクトでは、圧力・温度・流量・長さなどの物理�
 
 ### 統合モデル
 
-```mermaid
-graph TB
-    subgraph Ontology["Layer 0: オントロジー"]
-        C["Concept: 蒸留塔"]
-        R1["Relationship: part-of"]
-        R2["Relationship: feeds"]
-        P1["Property: 直径"]
-        P2["Property: 設計圧力"]
-    end
-    
-    subgraph Facets["ファセット分類"]
-        F1["種別: 蒸留塔"]
-        F2["機能: 分離"]
-        F3["材質: ステンレス鋼"]
-    end
-    
-    C --> F1
-    C --> F2
-    C --> F3
-    C --> R1
-    C --> R2
-    C --> P1
-    C --> P2
-    
-    style Ontology fill:#f3e5f5
-    style Facets fill:#e8f5e9
-```
+![facet ontology](../images/facet-ontology.jpg)
 
 ### OKFでの表現
 

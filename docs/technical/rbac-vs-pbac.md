@@ -8,6 +8,8 @@
 | **使用箇所** | Layer 2/3 のアクセス制御 |
 | **関連ドキュメント** | [ガバナンス](../governance/distributed-management.md), [承認プロセス](../governance/approval-workflow.md), [EPC Digital Thread](../index.md) |
 
+![rbac vs pbac](../images/rbac-vs-pbac.jpg)
+
 ## 概念：RBACとPBACとは何か
 
 **RBAC（Role-Based Access Control）** と **PBAC（Policy-Based Access Control）** は、**アクセス制御（Access Control）** の2つのパターンである。

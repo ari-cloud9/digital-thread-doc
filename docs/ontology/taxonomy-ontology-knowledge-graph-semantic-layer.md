@@ -1,5 +1,7 @@
 # Taxonomy、オントロジー、知識グラフ、セマンティックレイヤー
 
+![taxonomy ontology semantic](../images/taxonomy-ontology-semantic.jpg)
+
 ## 位置づけ
 
 | 項目 | 内容 |

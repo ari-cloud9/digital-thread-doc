@@ -16,29 +16,7 @@ Design IPOでは、各Processが **Input → Process → Output** の構造を�
 あるProcessの **Output** が、別のProcessの **Input** になることが多い。
 この「Processのつながり」を **Process Lineage（プロセス系譜）** と呼ぶ。
 
-```mermaid
-graph LR
-    subgraph P1["プロセス設計"]
-        direction TB
-        I1["Input: フィードデータ"]
-        O1["Output: PFD, P&ID"]
-    end
-    subgraph P2["機器選定"]
-        direction TB
-        I2["Input: PFD, 機器リスト"]
-        O2["Output: 機器仕様書"]
-    end
-    subgraph P3["配管設計"]
-        direction TB
-        I3["Input: P&ID, 機器リスト"]
-        O3["Output: 配管図, 材料リスト"]
-    end
-    P1 --> P2 --> P3
-    
-    style P1 fill:#e8f5e9
-    style P2 fill:#fff3e0
-    style P3 fill:#e3f2fd
-```
+![process lineage](../images/process-lineage.jpg)
 
 ## Lineageの表現方法
 

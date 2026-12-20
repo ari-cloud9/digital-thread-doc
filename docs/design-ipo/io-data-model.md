@@ -14,15 +14,7 @@
 
 Design IPOは、各設計業務を **Input（入力）→ Process（処理）→ Output（出力）** の構造で表現するモデルである。
 
-```mermaid
-graph LR
-    I["<b>Input（入力）</b><br/>フィードデータ（JSON）"] --> P["<b>Process（処理）</b><br/>プロセス設計（手作業+AI）"]
-    P --> O["<b>Output（出力）</b><br/>PFD・P&ID・機器リスト（JSON + ファイル）"]
-    
-    style I fill:#e8f5e9
-    style P fill:#fff3e0
-    style O fill:#e3f2fd
-```
+![design ipo](../images/design-ipo.jpg)
 
 ## I/Oデータモデルの管理方針
 
