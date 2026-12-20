@@ -58,38 +58,7 @@ EPCデジタルスレッドの構築は、**鉄道網の運用**に例えるこ�
 !!! note "状態・例外メタファー"
     上の**異なる貨車を連結して出発**・**運転見合わせ**・**臨時列車の先行設定**・**折り返し・回送運転**の4つは、状態・例外のメタファーである。下の図の実線（メインフロー）は変更せず、Process Lineage の DAG（有向非巡回グラフ）前提も崩さない。
 
-```mermaid
-graph TB
-    subgraph Railway["鉄道インフラメタファー"]
-        direction TB
-        L["線路<br/>Process Lineage"] --> S["駅<br/>Process（作業）"]
-        S --> I["貨車<br/>I/Oデータモデル"]
-        I --> O["信号・標識<br/>PM／EM"]
-        O --> P["運行計画／ダイヤ<br/>プロジェクトスケジューリング"]
-        P --> T["列車運行<br/>承認＋コレオグラフィー"]
-        T --> R["列車の運行実績<br/>デジタルスレッド"]
-        R --> N["鉄道網全体<br/>ワークフロー"]
-        
-        %% 状態・例外メタファー（点線＝メインフローには割とめず、DAGは崩れない）
-        I -.-> M["異なる貨車を連結して出発<br/>データ成熟度"]
-        O -.-> H["運転見合わせ（ホールド）<br/>下流作業の一時停止"]
-        P -.-> F["臨時列車の先行設定<br/>ファストトラック（並走）"]
-        T -.-> W["折り返し・回送運転<br/>リワーク（差し戻し）"]
-    end
-    
-    style L fill:#e8f5e9
-    style S fill:#e1f5ff
-    style I fill:#fff3e0
-    style O fill:#f3e5f5
-    style P fill:#fff9c4
-    style T fill:#fce4ec
-    style R fill:#c8e6c9
-    style N fill:#d1c4e9
-    style M fill:#fffde7,stroke-dasharray: 5 5
-    style H fill:#eceff1,stroke-dasharray: 5 5
-    style F fill:#fff9c4,stroke-dasharray: 5 5
-    style W fill:#ffebee,stroke-dasharray: 5 5
-```
+![railway metapher](images/railway-metaphor.jpg)
 
 ### 静的構造と動的運行の分離
 
@@ -160,19 +129,7 @@ graph TB
 
 ## 三層アーキテクチャの概要
 
-```mermaid
-graph LR
-    L2["<b>Layer 2: プロジェクト実行（トランザクション）</b><br/>Owner: PM / Store: PostgreSQL + PMツール<br/>変更頻度: 高（プロジェクトごとに増減）"]
-    L1["<b>Layer 1: Design IPO（業務構造）</b><br/>Owner: 設計部門 / Store: Git OKF bundle<br/>変更頻度: 低（業務プロセスとして安定）"]
-    L0["<b>Layer 0: オントロジー（意味）</b><br/>Owner: ドメイン専門家 / Store: オントロジーエディタ+Git<br/>変更頻度: 低（概念・関係・プロパティの定義）"]
-    
-    L2 -->|"参照"| L1
-    L1 -->|"参照"| L0
-    
-    style L2 fill:#e1f5ff
-    style L1 fill:#fff3e0
-    style L0 fill:#f3e5f5
-```
+![three layer architecture](images/three-layer-architecture.jpg)
 
 ## ドキュメントガイド
 

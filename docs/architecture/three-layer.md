@@ -62,25 +62,9 @@ EPC基本設計業務で生成される知識を、**変更頻度と所有権**�
 
 ## 三層の関係
 
-```mermaid
-graph LR
-    subgraph L0["Layer 0（意味）"]
-        A["オントロジー<br/>• concepts<br/>• relationships<br/>• properties"]
-    end
-    subgraph L1["Layer 1（構造）"]
-        B["Design IPO<br/>• Process定義<br/>• I/Oモデル<br/>• Lineage"]
-    end
-    subgraph L2["Layer 2（実行）"]
-        C["プロジェクト実行<br/>• tasks<br/>• data"]
-    end
-    
-    B -->|"参照"| A
-    C -->|"参照"| B
-    
-    style L0 fill:#f3e5f5
-    style L1 fill:#fff3e0
-    style L2 fill:#e1f5ff
-```
+![三層アーキテクチャの概要](../images/three-layer-architecture.jpg)
+
+*図: 普通のオントロジーから、動的なプロジェクト実行までを繋ぐ三層構造。*
 
 **変更頻度と所有権:**
 - Layer 0: 低変更頻度 / ドメイン専門家
